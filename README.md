@@ -79,21 +79,6 @@
 | 📋 **Chaos Board & Productivity Tools** | Agile task boards, real-time collaboration, and workflow orchestration | `Next.js`, `React`, `NestJS`, `Redis` |
 | 🤖 **AI & Data Science Exploration** | Practical ML models, predictive algorithms, data processing, and LLM applications | `Python`, `Scikit-Learn`, `Pandas`, `PyTorch` |
 
----
-
-### 📊 **GitHub Analytics & Activity**
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=methanol-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Methanol's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=methanol-dev&theme=tokyonight&hide_border=true" alt="Methanol's GitHub Streak" width="48%" />
-</div>
-
-<div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=methanol-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</div>
-
----
-
 ### 📬 **Let's Connect & Collaborate!**
 
 Feel free to reach out for freelance projects, technical discussions, or collaboration opportunities:
