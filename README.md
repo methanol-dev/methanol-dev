@@ -1,94 +1,64 @@
-<div align="center">
+# Methanol (`@methanol-dev`)
 
-  # 👋 Hi, I'm **Methanol (methanol-dev)** 🚀
-  
-  ### **Full-Stack Developer | Software Engineer | AI & Modern Web Enthusiast**
+**Full-Stack Software Engineer — Backend Systems, AI Engineering, Embedded IoT & Interactive Web**
 
-  <p align="center">
-    <a href="mailto:diepnhidhtn@gmail.com"><img src="https://img.shields.io/badge/Gmail-diepnhidhtn%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-    <a href="tel:+84333786867"><img src="https://img.shields.io/badge/Phone-%2B84%20333%20786%20867-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" /></a>
-    <a href="https://www.facebook.com/methanoldev"><img src="https://img.shields.io/badge/Facebook-methanoldev-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-    <a href="https://github.com/methanol-dev"><img src="https://img.shields.io/badge/GitHub-methanol--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
-
-  <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Passionate+Full-Stack+Developer;Building+Scalable+Web+%26+Mobile+Applications;NestJS+%7C+Laravel+%7C+Next.js+%7C+React;Exploring+AI+%26+Machine+Learning" alt="Typing SVG" />
-  </p>
-
-</div>
+[![Email](https://img.shields.io/badge/Email-diepnhidhtn%40gmail.com-18181B?style=flat-square)](mailto:diepnhidhtn@gmail.com)
+[![Phone / Zalo](https://img.shields.io/badge/Phone_%2F_Zalo-%2B84_333_786_867-18181B?style=flat-square)](tel:+84333786867)
+[![Facebook](https://img.shields.io/badge/Facebook-methanoldev-18181B?style=flat-square)](https://www.facebook.com/methanoldev)
+[![GitHub](https://img.shields.io/badge/GitHub-methanol--dev-18181B?style=flat-square)](https://github.com/methanol-dev)
 
 ---
 
-### 🌟 **About Me**
+## Overview
 
-- 🔭 I’m currently architecting and building high-performance web applications, e-commerce solutions, and real-time platforms.
-- 🌱 Continuously expanding expertise in **Backend Architecture (NestJS, Laravel)**, **Modern Frontend (React, Next.js, TypeScript)**, and **Machine Learning & AI Integration**.
-- 💼 Passionate about clean architecture, scalable systems, API design, and seamless user experiences.
-- 🎯 Always eager to collaborate on innovative products, open-source projects, and cutting-edge startups.
+Software engineer focused on shipping complete, end-to-end systems — from high-concurrency backend services and AI pipelines to embedded hardware kits, cross-platform desktop/mobile apps, and 3D web experiences.
 
----
-
-### 🛠️ **Tech Stack & Tools**
-
-<div align="center">
-
-#### **Languages**
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-</p>
-
-#### **Frameworks & Libraries**
-<p>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-</p>
-
-#### **Databases & DevOps / Tools**
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
-</div>
+- **Backend & Distributed Systems:** API architecture, transactional workflows, data pipelines, and production hosting across `Python (FastAPI)`, `TypeScript (NestJS / Node.js)`, `PHP (Laravel)`, and `Java (Spring Boot)`.
+- **AI & Agentic Engineering:** Multi-agent orchestration, LLM routing (`Ollama`, `Gemini`, `Groq`, `DeepSeek`), MCP integrations, and applied ML/XAI pipelines.
+- **Embedded IoT & Native Tooling:** `ESP8266` C++/PlatformIO firmware (BearSSL TLS, LittleFS, Captive Portal, WOL) paired with `Rust / Tauri v2` Windows utilities.
+- **Interactive Web, 3D & Mobile:** `Next.js`, `React`, `Three.js / WebGL / WebAR`, `Flutter`, and `LibGDX`.
 
 ---
 
-### 🚀 **Featured Projects & Domains**
+## Selected Public Repositories
 
-| Project / Domain | Description | Technologies |
+| Project | Summary | Stack |
 | :--- | :--- | :--- |
-| 🍹 **Online Bar & Interactive Apps** | Real-time interactive entertainment and trend-based community platforms | `TypeScript`, `Node.js`, `WebSocket`, `React` |
-| 🛍️ **E-Commerce & Management Systems** | Full-featured commerce platforms, booking apps, and retail solutions | `Laravel`, `NestJS`, `MySQL`, `Tailwind CSS` |
-| 📋 **Chaos Board & Productivity Tools** | Agile task boards, real-time collaboration, and workflow orchestration | `Next.js`, `React`, `NestJS`, `Redis` |
-| 🤖 **AI & Data Science Exploration** | Practical ML models, predictive algorithms, data processing, and LLM applications | `Python`, `Scikit-Learn`, `Pandas`, `PyTorch` |
+| **[creator-intelligence-engine](https://github.com/methanol-dev/creator-intelligence-engine)** | Scalable social data scraping, ClickHouse analytics, and multi-agent matching pipeline | `Python`, `ClickHouse`, `Multi-Agent AI` |
+| **[mobi-ar](https://github.com/methanol-dev/mobi-ar)** | Mobile WebAR 3D product showcase ([live demo](https://ar.methanol.io.vn)) | `TypeScript`, `Three.js`, `WebGL`, `WebAR` |
+| **[readflow-pdf](https://github.com/methanol-dev/readflow-pdf)** | Android PDF e-reader with smart text reflow, custom typography, and OLED/Sepia themes | `Flutter`, `Dart` |
+| **[hoi-ky-nga-re](https://github.com/methanol-dev/hoi-ky-nga-re)** | Interactive Vietnamese branching visual novel engine (5 chapters, 52 scenes, 18 endings) | `JavaScript`, `HTML/CSS`, `Cloudflare Pages` |
+| **[english-master](https://github.com/methanol-dev/english-master)** | 4-stage interactive English communication & interview trainer with Web Speech AI and 3D SRS flashcards | `JavaScript`, `Web Speech API` |
+| **[agent-skillpack](https://github.com/methanol-dev/agent-skillpack)** | Reusable engineering rules, agent workflows, and automation skillpacks | `AI Engineering`, `MCP` |
 
-### 📬 **Let's Connect & Collaborate!**
+---
 
-Feel free to reach out for freelance projects, technical discussions, or collaboration opportunities:
+## Private & Commercial Work
 
-- 📱 **Phone / Zalo**: `+84 333 786 867`
-- 📧 **Email**: [`diepnhidhtn@gmail.com`](mailto:diepnhidhtn@gmail.com)
-- 🌐 **Facebook**: [facebook.com/methanoldev](https://www.facebook.com/methanoldev)
-- 🐙 **GitHub**: [@methanol-dev](https://github.com/methanol-dev)
+- **ESP-WOL-Kit (Hardware + Desktop Product):** Commercial ESP8266 Wake-on-LAN over Telegram kit with hardened C++/PlatformIO firmware (TLS session resumption, WPA2 Captive Portal, dual-port WOL + LAN online probe) and a portable `Tauri v2 / Rust` Windows setup tool.
+- **Umaru AI Platform:** Self-hosted Discord AI & community automation platform with `discord.py`, `FastAPI`, `PostgreSQL 16`, `Next.js 16` admin dashboard, and `Playwright` rendering.
+- **Cryptographic ML Research (MDS Matrices):** Genetic Algorithm and ML/XAI pipelines optimizing hardware XOR/circuit depth of MDS matrices over `GF(2^8)` and `GF(2^32)`.
+- **Client Web, Fintech & Mobile Delivery:** Production business/SEO websites, backend transaction/crypto withdrawal workflows, desktop automation packages (`Nuitka` / `Inno Setup`), and Android games (`LibGDX` + Google Play IAP).
 
-<div align="center">
-  <br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,28,34,56&height=100&section=footer" width="100%"/>
-</div>
+---
+
+## Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript`, `JavaScript`, `Python`, `Rust`, `C/C++`, `PHP`, `Dart`, `Java`, `SQL` |
+| **Backend & Data** | `FastAPI`, `NestJS`, `Node.js`, `Laravel`, `Spring Boot`, `PostgreSQL`, `MySQL`, `ClickHouse`, `MongoDB`, `Redis` |
+| **Frontend, 3D & Mobile** | `Next.js`, `React`, `Tailwind CSS`, `Three.js / WebGL`, `Tauri v2`, `Flutter`, `LibGDX` |
+| **Embedded & Systems** | `ESP8266`, `PlatformIO`, `LittleFS`, `BearSSL`, `Win32 / Serial SLIP`, `Playwright`, `Nuitka` |
+| **Infra & Workflow** | `Docker`, `Linux`, `GitHub Actions CI/CD`, `Cloudflare Workers / Tunnel`, `Git Worktree`, `MCP` |
+
+---
+
+## Contact
+
+Available for senior engineering roles, technical architecture consulting, and select product collaborations.
+
+- **Email:** [diepnhidhtn@gmail.com](mailto:diepnhidhtn@gmail.com)
+- **Phone / Zalo:** `+84 333 786 867`
+- **Facebook:** [facebook.com/methanoldev](https://www.facebook.com/methanoldev)
+- **GitHub:** [github.com/methanol-dev](https://github.com/methanol-dev)
