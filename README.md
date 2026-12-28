@@ -24,6 +24,8 @@ Software engineer focused on shipping complete, end-to-end systems — from high
 
 | Project | Summary | Stack |
 | :--- | :--- | :--- |
+| **[esp-wol-kit](https://github.com/methanol-dev/esp-wol-kit)** | Open-source ESP8266 Telegram Wake-on-LAN bridge (BearSSL TLS 1.2) + 1-click Rust/Tauri v2 Windows flasher ([EN Docs](https://wol.methanol.io.vn/en/) · [VI Docs](https://wol.methanol.io.vn/)) | `C++ / ESP8266`, `Rust`, `Tauri v2`, `Astro` |
+| **[vramcost-cli](https://github.com/methanol-dev/vramcost-cli)** | Zero-dependency CLI & open JSON dataset for LLM VRAM sizing, GPU fit, tokens/sec, and API costs ([methanol.io.vn](https://methanol.io.vn)) | `Node.js`, `JSON Schema`, `CLI` |
 | **[creator-intelligence-engine](https://github.com/methanol-dev/creator-intelligence-engine)** | Scalable social data scraping, ClickHouse analytics, and multi-agent matching pipeline | `Python`, `ClickHouse`, `Multi-Agent AI` |
 | **[mobi-ar](https://github.com/methanol-dev/mobi-ar)** | Mobile WebAR 3D product showcase ([live demo](https://ar.methanol.io.vn)) | `TypeScript`, `Three.js`, `WebGL`, `WebAR` |
 | **[readflow-pdf](https://github.com/methanol-dev/readflow-pdf)** | Android PDF e-reader with smart text reflow, custom typography, and OLED/Sepia themes | `Flutter`, `Dart` |
@@ -35,7 +37,6 @@ Software engineer focused on shipping complete, end-to-end systems — from high
 
 ## Private & Commercial Work
 
-- **ESP-WOL-Kit (Hardware + Desktop Product):** Commercial ESP8266 Wake-on-LAN over Telegram kit with hardened C++/PlatformIO firmware (TLS session resumption, WPA2 Captive Portal, dual-port WOL + LAN online probe) and a portable `Tauri v2 / Rust` Windows setup tool.
 - **Umaru AI Platform:** Self-hosted Discord AI & community automation platform with `discord.py`, `FastAPI`, `PostgreSQL 16`, `Next.js 16` admin dashboard, and `Playwright` rendering.
 - **Cryptographic ML Research (MDS Matrices):** Genetic Algorithm and ML/XAI pipelines optimizing hardware XOR/circuit depth of MDS matrices over `GF(2^8)` and `GF(2^32)`.
 - **Client Web, Fintech & Mobile Delivery:** Production business/SEO websites, backend transaction/crypto withdrawal workflows, desktop automation packages (`Nuitka` / `Inno Setup`), and Android games (`LibGDX` + Google Play IAP).
